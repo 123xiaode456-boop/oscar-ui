@@ -14,7 +14,7 @@
   "files": [
     "dist/"
   ],
-  "repository": "git@github.com:delta62/oscar-ui.git",
+  "repository": "git+https://github.com/delta62/oscar-ui.git",
   "author": "Sam Noedel <sam.noedel@gmail.com>",
   "license": "GPL-3.0",
   "dependencies": {
